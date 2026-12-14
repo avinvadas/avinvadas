@@ -2,11 +2,9 @@
 **Product Designer & Creative Director**<br/>
 
 Might be helpful with:
-- Getting a Design System up and running
-- Coding stuff for design people.
-- Designing stuff for code people.
-- Mentoring design teams.
-- Making Strategy, Design, and Code play nice together.
+- Getting Design Systems up, running, and rightly rigged.
+- Guiding and mentoring design teams.
+- Building strategy into the design workflow and product DNA.
 
 
 
