@@ -1,5 +1,5 @@
 # Avin Vadas
-**Product Designer & Creative Director**<br/>
+**Visual artist & design systems architect**<br/>
 
 Might be helpful with:
 - Getting Design Systems up, running, and rightly rigged.
